@@ -1,6 +1,6 @@
 Welcome to the project-test-13 wiki!
 
-For this project, we will apply software testing techniques at various test levels in the scope of a veterinarian clinic management system (implemented as a Java Spring application).
+For this project, we will apply software testing techniques at various test levels in the scope of a veterinarian clinic management system which was already handed to us (implemented as a Java Spring application).
 # Test Plan
 We have decided to distribute the work so that each team member is working alone on one test level (i.e Unit, Integration, API, Acceptance), and two team members are working on Non-Functional testing, as this test level requires more work. We felt this was the best way to distribute the work because each individual can focus all of their attention towards one testing technique and the corresponding report, as opposed to everyone jumping between different test levels which would cause confusion by constantly having to change our mindsets. However, if any team member requires help with their assigned test level, then anyone who is ahead with their testing could offer assistance. The exact distribution of work can be found in the [Roles and Responsibilites](https://github.com/McGill-ECSE429-Fall2021/project-test-13/wiki/Group-Project---13#roles-and-responsibilities) section below.
 
