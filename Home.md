@@ -1,6 +1,6 @@
 ## Welcome to the project-test-13 wiki!
 
-[Our Testing Project Report can be found here](https://github.com/McGill-ECSE429-Fall2021/project-test-13/wiki/Group-Project---13), with quick links to every section on the sidebar.
+[Our Testing Project Report can be found here](https://github.com/MathieuJMagri/testingProject/wiki/Project-Results), with quick links to every section on the sidebar.
 
 | Team Members |
 |---|
